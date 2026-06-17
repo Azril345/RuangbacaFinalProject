@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "99223670691",
+    "project_id": "ruangbaca-5e5e5",
+    "storage_bucket": "ruangbaca-5e5e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:99223670691:android:2b84ebde23aa9ff4975416",
+        "android_client_info": {
+          "package_name": "com.example.ruangbaca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJwyITaKbgfb9wLf2wuJLQ6YE80WCSp34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

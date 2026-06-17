@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Ruangbaca" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/navy</item>
+        <item name="colorSecondary">@color/pink</item>
+
+    </style>
+
+    <style name="Theme.Ruangbaca" parent="Base.Theme.Ruangbaca" />
+</resources>

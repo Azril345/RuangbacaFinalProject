@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#1E293B"
+                android:endColor="#334155"
+                android:angle="90"/>
+
+            <corners android:radius="20dp"/>
+
+            <padding
+                android:left="12dp"
+                android:right="12dp"
+                android:top="14dp"
+                android:bottom="14dp"/>
+        </shape>
+    </item>
+</selector>
